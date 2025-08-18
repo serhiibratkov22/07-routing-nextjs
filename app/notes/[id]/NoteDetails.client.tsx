@@ -4,7 +4,7 @@ import { useQuery } from '@tanstack/react-query';
 import { fetchNoteById } from '@/lib/api';
 import css from './NoteDetails.module.css';
 import Loader from '@/app/loading';
-import Error from '../error';
+import Error from './error';
 
 type NoteDetailsClientProps = {
   id: string;
